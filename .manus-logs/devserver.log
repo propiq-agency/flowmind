@@ -1,0 +1,135 @@
+[2026-05-12T22:09:52.165Z] Starting dev server with command: pnpm run dev
+[2026-05-12T22:09:55.696Z] 
+[2026-05-12T22:09:55.698Z] > flowmind@1.0.0 dev /home/ubuntu/flowmind
+[2026-05-12T22:09:55.698Z] > NODE_ENV=development tsx watch server/_core/index.ts
+[2026-05-12T22:09:55.699Z] 
+[2026-05-12T22:09:57.856Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-12T22:09:58.248Z] Server running on http://localhost:3000/
+[2026-05-12T22:11:24.750Z] 6:11:24 PM [vite] (client) page reload index.html
+[2026-05-12T22:12:21.010Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-12T22:12:23.868Z] 6:12:23 PM [vite] (client) ✨ new dependencies optimized: @radix-ui/react-dialog
+[2026-05-12T22:12:23.869Z] 6:12:23 PM [vite] (client) ✨ optimized dependencies changed. reloading
+[2026-05-12T22:15:12.126Z] 6:15:12 PM [tsx] change in ./server/_core/env.ts Restarting...
+[2026-05-12T22:15:13.916Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-12T22:15:14.186Z] Server running on http://localhost:3000/
+[2026-05-12T22:15:17.389Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-12T22:15:32.920Z] 6:15:32 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-05-12T22:15:34.738Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-12T22:15:34.999Z] Server running on http://localhost:3000/
+[2026-05-12T22:15:37.537Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-12T22:16:48.926Z] 6:16:48 PM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-05-12T22:18:12.235Z] 6:18:12 PM [vite] (client) hmr update /src/index.css
+[2026-05-12T22:18:22.664Z] 6:18:22 PM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-05-12T23:03:34.563Z] 7:03:34 PM [tsx] change in ./server/routers/contact.ts Restarting...
+[2026-05-12T23:03:36.186Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-12T23:03:36.437Z] Server running on http://localhost:3000/
+[2026-05-12T23:03:39.974Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-12T23:19:10.683Z] 7:19:10 PM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-05-12T23:20:45.730Z] 7:20:45 PM [tsx] change in ./server/_core/env.ts Restarting...
+[2026-05-12T23:20:47.314Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-12T23:20:47.589Z] Server running on http://localhost:3000/
+[2026-05-12T23:20:58.794Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-12T23:20:59.811Z] 7:20:59 PM [tsx] change in ./server/routers/contact.ts Restarting...
+[2026-05-12T23:21:01.412Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-12T23:21:01.638Z] Server running on http://localhost:3000/
+[2026-05-12T23:21:02.226Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-12T23:21:05.187Z] 7:21:05 PM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-05-12T23:45:17.200Z] 7:45:17 PM [vite] changed tsconfig file detected: /home/ubuntu/flowmind/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2026-05-12T23:45:17.205Z] 7:45:17 PM [vite] (client) page reload index.html
+[2026-05-12T23:45:17.206Z] 7:45:17 PM [vite] (client) page reload public/.gitkeep
+[2026-05-12T23:45:17.206Z] 7:45:17 PM [vite] (client) page reload public/__manus__/debug-collector.js
+[2026-05-12T23:45:17.206Z] 7:45:17 PM [vite] (client) page reload src/App.tsx
+[2026-05-12T23:45:17.207Z] 7:45:17 PM [vite] (client) page reload src/_core/hooks/useAuth.ts
+[2026-05-12T23:45:17.207Z] 7:45:17 PM [vite] (client) page reload src/components/AIChatBox.tsx
+[2026-05-12T23:45:17.207Z] 7:45:17 PM [vite] (client) page reload src/components/DashboardLayout.tsx
+[2026-05-12T23:45:17.208Z] 7:45:17 PM [vite] (client) page reload src/components/DashboardLayoutSkeleton.tsx
+[2026-05-12T23:45:17.208Z] 7:45:17 PM [vite] (client) page reload src/components/ErrorBoundary.tsx
+[2026-05-12T23:45:17.208Z] 7:45:17 PM [vite] (client) page reload src/components/ManusDialog.tsx
+[2026-05-12T23:45:17.208Z] 7:45:17 PM [vite] (client) page reload src/components/Map.tsx
+[2026-05-12T23:45:17.209Z] 7:45:17 PM [vite] (client) page reload src/components/ui/accordion.tsx
+[2026-05-12T23:45:17.209Z] 7:45:17 PM [vite] (client) page reload src/components/ui/alert-dialog.tsx
+[2026-05-12T23:45:17.209Z] 7:45:17 PM [vite] (client) page reload src/components/ui/alert.tsx
+[2026-05-12T23:45:17.210Z] 7:45:17 PM [vite] (client) page reload src/components/ui/aspect-ratio.tsx
+[2026-05-12T23:45:17.210Z] 7:45:17 PM [vite] (client) page reload src/components/ui/avatar.tsx
+[2026-05-12T23:45:17.210Z] 7:45:17 PM [vite] (client) page reload src/components/ui/badge.tsx
+[2026-05-12T23:45:17.210Z] 7:45:17 PM [vite] (client) page reload src/components/ui/breadcrumb.tsx
+[2026-05-12T23:45:17.211Z] 7:45:17 PM [vite] (client) page reload src/components/ui/button-group.tsx
+[2026-05-12T23:45:17.211Z] 7:45:17 PM [vite] (client) page reload src/components/ui/button.tsx
+[2026-05-12T23:45:17.211Z] 7:45:17 PM [vite] (client) page reload src/components/ui/calendar.tsx
+[2026-05-12T23:45:17.211Z] 7:45:17 PM [vite] (client) page reload src/components/ui/card.tsx
+[2026-05-12T23:45:17.212Z] 7:45:17 PM [vite] (client) page reload src/components/ui/carousel.tsx
+[2026-05-12T23:45:17.212Z] 7:45:17 PM [vite] (client) page reload src/components/ui/chart.tsx
+[2026-05-12T23:45:17.212Z] 7:45:17 PM [vite] (client) page reload src/components/ui/checkbox.tsx
+[2026-05-12T23:45:17.213Z] 7:45:17 PM [vite] (client) page reload src/components/ui/collapsible.tsx
+[2026-05-12T23:45:17.213Z] 7:45:17 PM [vite] (client) page reload src/components/ui/command.tsx
+[2026-05-12T23:45:17.213Z] 7:45:17 PM [vite] (client) page reload src/components/ui/context-menu.tsx
+[2026-05-12T23:45:17.213Z] 7:45:17 PM [vite] (client) page reload src/components/ui/dialog.tsx
+[2026-05-12T23:45:17.214Z] 7:45:17 PM [vite] (client) page reload src/components/ui/drawer.tsx
+[2026-05-12T23:45:17.214Z] 7:45:17 PM [vite] (client) page reload src/components/ui/dropdown-menu.tsx
+[2026-05-12T23:45:17.214Z] 7:45:17 PM [vite] (client) page reload src/components/ui/empty.tsx
+[2026-05-12T23:45:17.215Z] 7:45:17 PM [vite] (client) page reload src/components/ui/field.tsx
+[2026-05-12T23:45:17.215Z] 7:45:17 PM [vite] (client) page reload src/components/ui/form.tsx
+[2026-05-12T23:45:17.215Z] 7:45:17 PM [vite] (client) page reload src/components/ui/hover-card.tsx
+[2026-05-12T23:45:17.215Z] 7:45:17 PM [vite] (client) page reload src/components/ui/input-group.tsx
+[2026-05-12T23:45:17.216Z] 7:45:17 PM [vite] (client) page reload src/components/ui/input-otp.tsx
+[2026-05-12T23:45:17.216Z] 7:45:17 PM [vite] (client) page reload src/components/ui/input.tsx
+[2026-05-12T23:45:17.216Z] 7:45:17 PM [vite] (client) page reload src/components/ui/item.tsx
+[2026-05-12T23:45:17.217Z] 7:45:17 PM [vite] (client) page reload src/components/ui/kbd.tsx
+[2026-05-12T23:45:17.217Z] 7:45:17 PM [vite] (client) page reload src/components/ui/label.tsx
+[2026-05-12T23:45:17.217Z] 7:45:17 PM [vite] (client) page reload src/components/ui/menubar.tsx
+[2026-05-12T23:45:17.217Z] 7:45:17 PM [vite] (client) page reload src/components/ui/navigation-menu.tsx
+[2026-05-12T23:45:17.218Z] 7:45:17 PM [vite] (client) page reload src/components/ui/pagination.tsx
+[2026-05-12T23:45:17.218Z] 7:45:17 PM [vite] (client) page reload src/components/ui/popover.tsx
+[2026-05-12T23:45:17.218Z] 7:45:17 PM [vite] (client) page reload src/components/ui/progress.tsx
+[2026-05-12T23:45:17.218Z] 7:45:17 PM [vite] (client) page reload src/components/ui/radio-group.tsx
+[2026-05-12T23:45:17.219Z] 7:45:17 PM [vite] (client) page reload src/components/ui/resizable.tsx
+[2026-05-12T23:45:17.219Z] 7:45:17 PM [vite] (client) page reload src/components/ui/scroll-area.tsx
+[2026-05-12T23:45:17.219Z] 7:45:17 PM [vite] (client) page reload src/components/ui/select.tsx
+[2026-05-12T23:45:17.220Z] 7:45:17 PM [vite] (client) page reload src/components/ui/separator.tsx
+[2026-05-12T23:45:17.220Z] 7:45:17 PM [vite] (client) page reload src/components/ui/sheet.tsx
+[2026-05-12T23:45:17.220Z] 7:45:17 PM [vite] (client) page reload src/components/ui/sidebar.tsx
+[2026-05-12T23:45:17.220Z] 7:45:17 PM [vite] (client) page reload src/components/ui/skeleton.tsx
+[2026-05-12T23:45:17.221Z] 7:45:17 PM [vite] (client) page reload src/components/ui/slider.tsx
+[2026-05-12T23:45:17.221Z] 7:45:17 PM [vite] (client) page reload src/components/ui/sonner.tsx
+[2026-05-12T23:45:17.221Z] 7:45:17 PM [vite] (client) page reload src/components/ui/spinner.tsx
+[2026-05-12T23:45:17.222Z] 7:45:17 PM [vite] (client) page reload src/components/ui/switch.tsx
+[2026-05-12T23:45:17.222Z] 7:45:17 PM [vite] (client) page reload src/components/ui/table.tsx
+[2026-05-12T23:45:17.222Z] 7:45:17 PM [vite] (client) page reload src/components/ui/tabs.tsx
+[2026-05-12T23:45:17.222Z] 7:45:17 PM [vite] (client) page reload src/components/ui/textarea.tsx
+[2026-05-12T23:45:17.223Z] 7:45:17 PM [vite] (client) page reload src/components/ui/toggle-group.tsx
+[2026-05-12T23:45:17.223Z] 7:45:17 PM [vite] (client) page reload src/components/ui/toggle.tsx
+[2026-05-12T23:45:17.223Z] 7:45:17 PM [vite] (client) page reload src/components/ui/tooltip.tsx
+[2026-05-12T23:45:17.224Z] 7:45:17 PM [vite] (client) page reload src/const.ts
+[2026-05-12T23:45:17.224Z] 7:45:17 PM [vite] (client) page reload src/contexts/ThemeContext.tsx
+[2026-05-12T23:45:17.224Z] 7:45:17 PM [vite] (client) page reload src/hooks/useComposition.ts
+[2026-05-12T23:45:17.224Z] 7:45:17 PM [vite] (client) page reload src/hooks/useMobile.tsx
+[2026-05-12T23:45:17.225Z] 7:45:17 PM [vite] (client) page reload src/hooks/usePersistFn.ts
+[2026-05-12T23:45:17.225Z] 7:45:17 PM [vite] (client) hmr update /src/index.css
+[2026-05-12T23:45:17.225Z] 7:45:17 PM [vite] (client) page reload src/lib/trpc.ts
+[2026-05-12T23:45:17.226Z] 7:45:17 PM [vite] (client) page reload src/lib/utils.ts
+[2026-05-12T23:45:17.226Z] 7:45:17 PM [vite] (client) page reload src/main.tsx
+[2026-05-12T23:45:17.226Z] 7:45:17 PM [vite] (client) page reload src/pages/ComponentShowcase.tsx
+[2026-05-12T23:45:17.226Z] 7:45:17 PM [vite] (client) page reload src/pages/Home.tsx
+[2026-05-12T23:45:17.227Z] 7:45:17 PM [vite] (client) page reload src/pages/NotFound.tsx
+[2026-05-12T23:45:17.227Z] 7:45:17 PM [vite] (client) page reload /home/ubuntu/flowmind/shared/const.ts
+[2026-05-12T23:45:17.302Z] 7:45:17 PM [tsx] unlink in ./vite.config.ts Restarting...
+[2026-05-12T23:45:17.647Z] c
+[2026-05-12T23:45:17.648Z] node:internal/modules/run_main:122
+[2026-05-12T23:45:17.649Z] triggerUncaughtException(
+[2026-05-12T23:45:17.649Z] ^
+[2026-05-12T23:45:17.649Z] Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/ubuntu/flowmind/server/_core/index.ts' imported from /home/ubuntu/flowmind/
+[2026-05-12T23:45:17.650Z] at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+[2026-05-12T23:45:17.650Z] at moduleResolve (node:internal/modules/esm/resolve:932:10)
+[2026-05-12T23:45:17.650Z] at defaultResolve (node:internal/modules/esm/resolve:1056:11)
+[2026-05-12T23:45:17.651Z] at nextResolve (node:internal/modules/esm/hooks:748:28)
+[2026-05-12T23:45:17.651Z] at resolveBase (file:///home/ubuntu/flowmind/node_modules/.pnpm/tsx@4.20.6/node_modules/tsx/dist/esm/index.mjs?1778629517486:2:3744)
+[2026-05-12T23:45:17.651Z] at resolveDirectory (file:///home/ubuntu/flowmind/node_modules/.pnpm/tsx@4.20.6/node_modules/tsx/dist/esm/index.mjs?1778629517486:2:4243)
+[2026-05-12T23:45:17.652Z] at resolveTsPaths (file:///home/ubuntu/flowmind/node_modules/.pnpm/tsx@4.20.6/node_modules/tsx/dist/esm/index.mjs?1778629517486:2:4984)
+[2026-05-12T23:45:17.652Z] at resolve (file:///home/ubuntu/flowmind/node_modules/.pnpm/tsx@4.20.6/node_modules/tsx/dist/esm/index.mjs?1778629517486:2:5361)
+[2026-05-12T23:45:17.653Z] at nextResolve (node:internal/modules/esm/hooks:748:28)
+[2026-05-12T23:45:17.653Z] at Hooks.resolve (node:internal/modules/esm/hooks:240:30) {
+[2026-05-12T23:45:17.653Z] code: 'ERR_MODULE_NOT_FOUND',
+[2026-05-12T23:45:17.653Z] url: 'file:///home/ubuntu/flowmind/server/_core/index.ts'
+[2026-05-12T23:45:17.654Z] }
+[2026-05-12T23:45:17.654Z] 
+[2026-05-12T23:45:17.655Z] Node.js v22.13.0
